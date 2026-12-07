@@ -1,9 +1,10 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 
 const Home = () => {
   const navigate = useNavigate();
   const canvasRef = useRef(null);
+  const [orbLogoFailed, setOrbLogoFailed] = useState(false);
 
   // Animated starfield
   useEffect(() => {
@@ -36,9 +37,15 @@ const Home = () => {
     };
     draw();
 
-    const handleResize = () => { canvas.width = window.innerWidth; canvas.height = window.innerHeight; };
+    const handleResize = () => {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    };
     window.addEventListener('resize', handleResize);
-    return () => { cancelAnimationFrame(animId); window.removeEventListener('resize', handleResize); };
+    return () => {
+      cancelAnimationFrame(animId);
+      window.removeEventListener('resize', handleResize);
+    };
   }, []);
 
   const zodiacSigns = ["♈", "♉", "♊", "♋", "♌", "♍", "♎", "♏", "♐", "♑", "♒", "♓"];
@@ -78,9 +85,13 @@ const Home = () => {
       {/* NAV */}
       <nav className="relative z-10 border-b" style={{ borderColor: "rgba(139,92,246,0.2)", background: "rgba(6,4,15,0.6)", backdropFilter: "blur(12px)" }}>
         <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-          <div className="flex items-center gap-3">
-            <img src="/logo.png" alt="Hamro Astro" className="w-9 h-9 rounded-full" onError={(e) => { e.target.style.display = 'none'; }} />
-            <span className="cinzel font-semibold text-white text-lg tracking-wider">HAMRO ASTRO</span>
+          <div className="flex items-center gap-3 shrink-0">
+            <img
+              src="/hamroastrology_logo.png"
+              alt="Hamro Astro"
+              className="h-10 sm:h-11 w-auto max-w-[180px] object-contain"
+              onError={(e) => { e.currentTarget.style.display = 'none'; }}
+            />
           </div>
           <div className="flex items-center gap-2 sm:gap-4">
             <button onClick={() => navigate('/login')}
@@ -98,17 +109,38 @@ const Home = () => {
 
       {/* HERO */}
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-16 sm:pt-24 pb-10 text-center">
-
         {/* Floating orb */}
         <div className="flex justify-center mb-8 sm:mb-10">
-          <div className="float relative">
-            <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full flex items-center justify-center text-5xl sm:text-6xl"
-              style={{ background: "radial-gradient(circle, rgba(139,92,246,0.25) 0%, rgba(99,102,241,0.1) 60%, transparent 100%)", border: "1px solid rgba(139,92,246,0.3)", boxShadow: "0 0 40px rgba(139,92,246,0.25), inset 0 0 30px rgba(139,92,246,0.1)" }}>
-              🔮
+          <div className="float relative flex items-center justify-center">
+            {/* Rotating orbit ring */}
+            <div
+              aria-hidden="true"
+              className="rotate-slow absolute w-36 h-36 sm:w-40 sm:h-40 rounded-full pointer-events-none"
+              style={{ border: "1px dashed rgba(139,92,246,0.3)" }}
+            />
+
+            {/* Floating orb */}
+            <div
+              className="relative z-10 w-24 h-24 sm:w-28 sm:h-28 rounded-full flex items-center justify-center p-2 overflow-hidden"
+              style={{
+                background: "#0d1117",
+                border: "1px solid rgba(252,186,3,0.35)",
+                boxShadow: "0 0 40px rgba(139,92,246,0.25), inset 0 0 30px rgba(139,92,246,0.1)",
+              }}
+            >
+              {orbLogoFailed ? (
+                <span className="text-4xl sm:text-5xl leading-none" role="img" aria-label="Hamro Astro">
+                  🔮
+                </span>
+              ) : (
+                <img
+                  src="/Hamro Astrology black bg full.png"
+                  alt="Hamro Astro"
+                  className="w-full h-full object-contain"
+                  onError={() => setOrbLogoFailed(true)}
+                />
+              )}
             </div>
-            {/* Orbit ring */}
-            <div className="rotate-slow absolute inset-0 m-auto w-36 h-36 sm:w-40 sm:h-40 rounded-full -top-6 -left-6 sm:-top-6 sm:-left-6"
-              style={{ border: "1px dashed rgba(139,92,246,0.3)" }} />
           </div>
         </div>
 
@@ -127,7 +159,7 @@ const Home = () => {
           </p>
         </div>
 
-       {/* CTA Buttons */}
+        {/* CTA Buttons */}
         <div className="fade-in-up flex flex-col sm:flex-row gap-4 justify-center items-center" style={{ animationDelay: "0.1s", opacity: 0 }}>
           <button onClick={() => navigate('/login')}
             className="glow-btn w-full sm:w-auto px-10 py-4 rounded-2xl text-white font-semibold text-base inter transition-all"
