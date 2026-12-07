@@ -519,7 +519,7 @@ export default function Messages() {
       {/* Sidebar Header */}
         <div className={`${headerBg} px-4 py-3 flex items-center justify-between border-b ${borderColor}`}>
           <div className="flex items-center gap-3">
-            <img src="/logo.png" alt="Hamro Astro" onClick={() => navigate("/adminprofile")}
+            <img src="/Hamro Astrology black bg full.png" alt="Hamro Astro" onClick={() => navigate("/adminprofile")}
               className="w-11 h-11 object-contain flex-shrink-0 cursor-pointer" />
             <div>
               <p className={`text-sm font-semibold ${textPrimary} cinzel`}>Hamro Astro</p>
