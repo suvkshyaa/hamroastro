@@ -476,13 +476,16 @@ export default function CustomerChat() {
       {/* ── CHAT AREA ── */}
       <div className="flex-1 flex flex-col w-full lg:w-auto h-screen overflow-hidden">
 
-        {/* Header */}
+{/* Header */}
         <div className={`${headerBg} border-b ${borderColor} flex-shrink-0`}>
           <div className="px-4 sm:px-6 py-4 flex items-center gap-3">
             <div className="w-10 h-10 lg:hidden flex-shrink-0" />
             <div className="relative flex-shrink-0">
-              <div className="w-10 h-10 rounded-full flex items-center justify-center text-white font-bold"
-                style={{ background: "linear-gradient(135deg, #6366f1, #8b5cf6)" }}>✦</div>
+              <img
+                src="/Hamro Astrology black bg full.png"
+                alt="Hamro Astro"
+                className="w-10 h-10 rounded-full object-cover bg-[#0C141D]"
+              />
               <div className={`absolute bottom-0 right-0 w-3 h-3 rounded-full border-2 border-white ${adminOnline ? "bg-emerald-400" : "bg-gray-500"}`} />
             </div>
             <div className="flex-1 min-w-0">
