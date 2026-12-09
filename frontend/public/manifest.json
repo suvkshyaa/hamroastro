@@ -3,12 +3,12 @@
   "name": "Hamro Astrology",
   "icons": [
     {
-      "src": "logo512.png",
+      "src": "hamroastrology_logo.png",
       "type": "image/png",
       "sizes": "192x192"
     },
     {
-      "src": "logo512.png",
+      "src": "hamroastrology_logo.png",
       "type": "image/png",
       "sizes": "512x512"
     }
