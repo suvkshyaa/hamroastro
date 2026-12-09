@@ -1,3 +1,13 @@
 # https://www.robotstxt.org/robotstxt.html
 User-agent: *
-Disallow:
+Disallow: /messages
+Disallow: /userprofile
+Disallow: /adminprofile
+Disallow: /dashboard
+Disallow: /chat/
+Disallow: /customerchat
+Disallow: /unauthorized
+Disallow: /api/
+Disallow: /app/
+
+Sitemap: https://hamroastro.com/sitemap.xml
