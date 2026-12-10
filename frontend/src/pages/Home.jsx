@@ -276,7 +276,8 @@ const Home = () => {
             <span className="cinzel text-purple-400 text-sm font-semibold">✦ HAMRO ASTRO</span>
           </div>
           <p className="inter text-purple-400/50 text-xs">© 2026 Hamro Astro. All rights reserved.</p>
-          <div className="flex gap-4">
+                    <div className="flex gap-4">
+            <a href="/rashi/" className="inter text-purple-400/60 hover:text-purple-300 text-xs transition-colors">Rashi</a>
             <button onClick={() => navigate('/login')} className="inter text-purple-400/60 hover:text-purple-300 text-xs transition-colors">Login</button>
             <button onClick={() => navigate('/register')} className="inter text-purple-400/60 hover:text-purple-300 text-xs transition-colors">Register</button>
           </div>
