@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
-import { FaEye, FaEyeSlash } from "react-icons/fa";
+import { FaEye, FaEyeSlash, FaFacebook, FaInstagram } from "react-icons/fa";
 import API, { setAuthToken } from "../api";
 
 export default function Login() {
@@ -359,9 +359,13 @@ export default function Login() {
         <p className="text-purple-300/45 text-xs inter">
           © 2026 Hamro Astro. All rights reserved.
         </p>
-        <div className="flex justify-center gap-4 mt-2">
-          <a href="https://www.instagram.com/hamro_astro/" target="_blank" rel="noopener noreferrer" className="inter text-purple-300/45 hover:text-purple-300 text-xs transition-colors">Instagram</a>
-          <a href="https://www.facebook.com/profile.php?id=61596554914355" target="_blank" rel="noopener noreferrer" className="inter text-purple-300/45 hover:text-purple-300 text-xs transition-colors">Facebook</a>
+        <div className="flex justify-center gap-5 mt-3">
+          <a href="https://www.instagram.com/hamro_astro/" target="_blank" rel="noopener noreferrer" aria-label="Hamro Astro on Instagram" className="text-purple-300/55 hover:text-amber-300 transition-colors">
+            <FaInstagram size={20} />
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=61596554914355" target="_blank" rel="noopener noreferrer" aria-label="Hamro Astro on Facebook" className="text-purple-300/55 hover:text-amber-300 transition-colors">
+            <FaFacebook size={20} />
+          </a>
         </div>
       </footer>
     </div>
