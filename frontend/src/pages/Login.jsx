@@ -359,6 +359,10 @@ export default function Login() {
         <p className="text-purple-300/45 text-xs inter">
           © 2026 Hamro Astro. All rights reserved.
         </p>
+        <div className="flex justify-center gap-4 mt-2">
+          <a href="https://www.instagram.com/hamro_astro/" target="_blank" rel="noopener noreferrer" className="inter text-purple-300/45 hover:text-purple-300 text-xs transition-colors">Instagram</a>
+          <a href="https://www.facebook.com/profile.php?id=61596554914355" target="_blank" rel="noopener noreferrer" className="inter text-purple-300/45 hover:text-purple-300 text-xs transition-colors">Facebook</a>
+        </div>
       </footer>
     </div>
   );
