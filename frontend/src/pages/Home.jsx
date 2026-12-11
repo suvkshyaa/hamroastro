@@ -134,8 +134,10 @@ const Home = () => {
                 </span>
               ) : (
                 <img
-                  src="/Hamro Astrology black bg full.png"
+                  src="/hamro-orb-256.png"
                   alt="Hamro Astro"
+                  width="256"
+                  height="256"
                   className="w-full h-full object-contain"
                   onError={() => setOrbLogoFailed(true)}
                 />
