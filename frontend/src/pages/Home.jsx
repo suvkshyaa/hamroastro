@@ -272,9 +272,13 @@ const Home = () => {
       {/* Footer */}
       <footer className="relative z-10 border-t py-8" style={{ borderColor: "rgba(139,92,246,0.15)", background: "rgba(6,4,15,0.4)" }}>
         <div className="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <div className="flex items-center gap-2">
-            <span className="cinzel text-purple-400 text-sm font-semibold">✦ HAMRO ASTRO</span>
-          </div>
+          <a href="/" aria-label="Hamro Astro home" className="flex items-center gap-2">
+            <img
+              src="/hamroastrology_logo.png"
+              alt="Hamro Astro"
+              className="h-9 w-auto max-w-[150px] object-contain"
+            />
+          </a>
           <p className="inter text-purple-400/50 text-xs">© 2026 Hamro Astro. All rights reserved.</p>
                     <div className="flex gap-4">
             <a href="/rashi/" className="inter text-purple-400/60 hover:text-purple-300 text-xs transition-colors">Rashi</a>
