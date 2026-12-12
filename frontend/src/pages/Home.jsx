@@ -87,8 +87,10 @@ const Home = () => {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
           <div className="flex items-center gap-3 shrink-0">
             <img
-              src="/hamroastrology_logo.png"
+              src="/hamro-logo-280.png"
               alt="Hamro Astro"
+              width="280"
+              height="140"
               className="h-10 sm:h-11 w-auto max-w-[180px] object-contain"
               onError={(e) => { e.currentTarget.style.display = 'none'; }}
             />
@@ -276,8 +278,10 @@ const Home = () => {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3">
           <a href="/" aria-label="Hamro Astro home" className="flex items-center gap-2">
             <img
-              src="/hamroastrology_logo.png"
+              src="/hamro-logo-280.png"
               alt="Hamro Astro"
+              width="280"
+              height="140"
               className="h-9 w-auto max-w-[150px] object-contain"
             />
           </a>
