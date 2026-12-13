@@ -381,7 +381,6 @@ export default function CustomerChat() {
   return (
     <div className={`min-h-screen w-full flex relative ${bg}`}>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&display=swap');
         .cinzel { font-family: 'Cinzel', serif; }
         .msg-sent     { background: linear-gradient(135deg, #6366f1, #8b5cf6); }
         .msg-recv     { background: ${isDark ? '#1e2130' : '#f1f5f9'}; }
