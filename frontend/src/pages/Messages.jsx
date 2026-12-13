@@ -497,7 +497,6 @@ export default function Messages() {
   return (
     <div className={`flex h-screen ${bg} overflow-hidden`}>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&display=swap');
         .cinzel { font-family: 'Cinzel', serif; }
         .msg-sent     { background: #fcba03; }
         .msg-recv     { background: ${isDark ? '#1e2130' : '#f1f5f9'}; }
