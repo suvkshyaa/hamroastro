@@ -143,7 +143,6 @@ export default function Login() {
       }}
     >
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap');
         .cinzel { font-family: 'Cinzel', serif; }
         .inter { font-family: 'Inter', sans-serif; }
         @keyframes floatUp { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
