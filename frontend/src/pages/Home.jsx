@@ -53,7 +53,6 @@ const Home = () => {
   return (
     <div className="min-h-screen relative overflow-hidden" style={{ background: "linear-gradient(135deg, #06040f 0%, #0d0721 40%, #130a2e 70%, #0a0620 100%)" }}>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500&display=swap');
         .cinzel { font-family: 'Cinzel', serif; }
         .inter { font-family: 'Inter', sans-serif; }
         @keyframes floatUp { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
